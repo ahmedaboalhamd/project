@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+<body class="bg-slate-900 text-white text-shadow-lg/30">
+    <nav
+      class="container bg-violet-500 mx-auto p-6 text-white font-sans text-xl font-semibold w-full text-shadow-lg/30"
+    >
+      <div class="flex item-center justify-between">
+        <div>
+          <h1 class="py-2 text-2xl">STAR CODING</h1>
+        </div>
+        <div class="hidden md:flex space-x-10">
+          <a href="index.html" class="py-2 hover:text-slate-300">Home</a>
+          <a href="All_Products.html" class="py-2 hover:text-slate-300">Prodects</a>
+          <a href="contact.html" class="py-2 hover:text-slate-300">Contact Us</a>
+          <a href="About.html" class="py-2 hover:text-slate-300">About Us</a>
+          <a href="#" class="py-2 hover:text-slate-300">Carts</a>
+          <a href="login.html" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:text-violet-950">Login In</a>
+        </div>
+        <button id="mobile-btn" class="md:hidden"><i class="fa-sharp-duotone fa-solid fa-bars text-3xl"></i></button>
+      </div>
+      <div class="md:hidden">
+        <div id="mobile-menu" class="flex flex-col bg-violet-500 opacity-70 py-6 px-6 items-center font-bold w-full gap-6">
+          <a href="index.html">Home</a>
+          <a href="All_Products.html">Prodects</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="About.html">About Us</a>
+          <a href="#">Carts</a>
+          <a href="login.html" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:text-violet-950">Login In</a>
+        </div>
+      </div>
+    </nav>
+    <section>
+      <div id="section">
+        <div class="container mx-auto my-20 text-center px-5">
+          <h2 class="font-bold text-4xl">Our Prodect Section Home Item</h2>
+          <p class="mt-8 mb-8 md:mb-20 max-w-5xl mx-auto">Browse our top categories and discover items selected to make your shopping easier and faster</p>
+          <h2 class="font-bold text-4xl text-violet-500">🏠 Home Decor</h2>
+          <br>
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Ceramic Flower Vase.jpg" alt="Home Items" class="w-40 rounded-full -mt-18">
+              <h5 class="font-bold text-xl mt-4">Ceramic Flower Vase</h5>
+              <p class="leading-6 text-base mt-2">Elegant ceramic vase perfect for modern and classic home styles</p>
+              <h2 class="text-xl text-green-400">💰 Price: 220 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-2">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/LED Scented Candle.jpg" alt="Home Items" class="w-30 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-4">LED Scented Candle</h5>
+              <p class="leading-6 text-base mt-2">Soft LED light with a relaxing scent for a cozy atmosphere</p>
+              <h2 class="text-xl text-green-400">💰 Price: 150 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-2">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Wall Art Canvas.jpg" alt="Home Items" class="w-40 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-4">Wall Art Canvas</h5>
+              <p class="leading-6 text-base mt-2">High-quality printed canvas that adds life to your walls</p>
+              <h2 class="text-xl text-green-400 mt-2">💰 Price: 300 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-3">Add to Cart</a>
+            </div> 
+          </div>
+        </div>
+        <div class="container mx-auto my-20 text-center px-5">
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Artificial Plant in Pot.jpg" alt="Home Items" class="w-40 rounded-full -mt-18">
+              <h5 class="font-bold text-xl mt-4">Artificial Plant in Pot</h5>
+              <p class="leading-6 text-base mt-2">Realistic artificial plant that stays fresh all year</p>
+              <h2 class="text-xl text-green-400  mt-2">💰 Price: 180 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-6">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Decorative Wooden Tray.jpg" alt="Home Items" class="w-38 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-4">Decorative Wooden Tray</h5>
+              <p class="leading-6 text-sm mt-2">Stylish wooden tray for décor or serving</p>
+              <h2 class="text-xl text-green-400  mt-5">💰 Price: 160 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-5">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Home Statue (Decor Figure).jpg" alt="Home Items" class="w-40 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-4">Home Statue (Decor Figure)</h5>
+              <p class="leading-6 text-sm mt-2">Modern decorative figure that adds elegance to any room</p>
+              <h2 class="text-xl text-green-400  mt-5">💰 Price: 200 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div> 
+          </div>
+        </div>
+        <hr>
+      </div>
+      <hr>
+      <div id="section">
+        <div class="container mx-auto my-20 text-center px-5">
+          <h2 class="font-bold text-4xl text-violet-500">📦 Home Essentials</h2>
+          <br>
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Multi-Purpose Storage Box.jpg" alt="Home Items" class="w-30 rounded-full -mt-21">
+              <h5 class="font-bold text-xl mt-4">Multi-Purpose Storage Box</h5>
+              <p class="leading-6 text-base mt-2">Durable box for organizing clothes, toys, or accessories</p>
+              <h2 class="text-xl text-green-400 mt-1">💰 Price: 120 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-2">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Bathroom Organizer Rack.jpg" alt="Home Items" class="w-40 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-4">Bathroom Organizer Rack</h5>
+              <p class="leading-6 text-base mt-4">Space-saving organizer for daily essentials</p>
+              <h2 class="text-xl text-green-400 mt-5">💰 Price: 140 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Laundry Basket.jpg" alt="Home Items" class="w-30 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-4">Laundry Basket</h5>
+              <p class="leading-6 text-base mt-2">Lightweight and foldable basket for easy laundry handling</p>
+              <h2 class="text-xl text-green-400">💰 Price: 170 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-2">Add to Cart</a>
+            </div> 
+          </div>
+        </div>
+        <div class="container mx-auto my-20 text-center px-5">
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Drawer Divider Set.jpg" alt="Home Items" class="w-30 rounded-full -mt-21">
+              <h5 class="font-bold text-xl mt-4">Drawer Divider Set</h5>
+              <p class="leading-6 text-base mt-5">Keeps your drawers clean and neatly arranged</p>
+              <h2 class="text-xl text-green-400  mt-2">💰 Price: 90 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-6">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Wall Mounted Shelf.jpg" alt="Home Items" class="w-30 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-4">Wall Mounted Shelf</h5>
+              <p class="leading-6 text-sm mt-2">Minimal shelf perfect for décor or small items</p>
+              <h2 class="text-xl text-green-400  mt-5">💰 Price: 180 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-5">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Under-Bed Storage Bag.jpg" alt="Home Items" class="w-30 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-4">Under-Bed Storage Bag</h5>
+              <p class="leading-6 text-sm mt-2">Large zip storage bag to save space efficiently</p>
+              <h2 class="text-xl text-green-400  mt-5">💰 Price: 130 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div> 
+          </div>
+        </div>
+        <hr>
+      </div>
+      <hr>
+      <div id="section">
+        <div class="container mx-auto my-20 text-center px-5">
+          <h2 class="font-bold text-4xl text-violet-500">🍳 Kitchen Items</h2>
+          <br>
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Non-Stick Frying Pan.jpg" alt="Home Items" class="w-30 rounded-full -mt-21">
+              <h5 class="font-bold text-xl mt-4">Non-Stick Frying Pan</h5>
+              <p class="leading-6 text-base mt-2">Premium non-stick pan for healthier cooking</p>
+              <h2 class="text-xl text-green-400 mt-4">💰 Price: 250 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-7">Add to Cart</a>
+            </div>
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Glass Cup Set (6 pcs).jpg" alt="Home Items" class="w-30 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-2">Glass Cup Set (6 pcs)</h5>
+              <p class="leading-6 text-base mt-2">Crystal-clear cups perfect for hot and cold drinks</p>
+              <h2 class="text-xl text-green-400 mt-5">💰 Price: 140 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Knife Set with Stand.jpg" alt="Home Items" class="w-28 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-4">Knife Set with Stand </h5>
+              <p class="leading-6 text-base mt-2">Sharp and durable stainless-steel knives</p>
+              <h2 class="text-xl text-green-400">💰 Price: 260 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-3">Add to Cart</a>
+            </div> 
+          </div>
+        </div>
+        <div class="container mx-auto my-20 text-center px-5">
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Food Container Set (5 pcs).jpg" alt="Home Items" class="w-30 rounded-full -mt-21">
+              <h5 class="font-bold text-xl mt-4">Food Container Set (5 pcs)</h5>
+              <p class="leading-6 text-base mt-5">Airtight containers to keep your food fresh</p>
+              <h2 class="text-xl text-green-400  mt-2">💰 Price: 120 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-6">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Cutting Board.jpg" alt="Home Items" class="w-30 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-4">Cutting Board</h5>
+              <p class="leading-6 text-sm mt-2">Strong wooden board suitable for daily use</p>
+              <h2 class="text-xl text-green-400  mt-5">💰 Price: 80 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-5">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Cooking Utensils Set.jpg" alt="Home Items" class="w-30 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-4">Cooking Utensils Set</h5>
+              <p class="leading-6 text-sm mt-3">Heat-resistant utensils made for safe and easy cooking</p>
+              <h2 class="text-xl text-green-400  mt-5">💰 Price: 150 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div> 
+          </div>
+        </div>
+        <hr>
+      </div>
+      <hr>
+      <div id="section">
+        <div class="container mx-auto my-20 text-center px-5">
+          <h2 class="font-bold text-4xl text-violet-500">💡 Lighting</h2>
+          <br>
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/LED Desk Lamp.jpg" alt="Home Items" class="w-30 rounded-full -mt-25">
+              <h5 class="font-bold text-xl mt-4">LED Desk Lamp</h5>
+              <p class="leading-6 text-base mt-2">Adjustable brightness for work or study</p>
+              <h2 class="text-xl text-green-400 mt-4">💰 Price: 230 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-7">Add to Cart</a>
+            </div>
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Bedside Night Light.jpg" alt="Home Items" class="w-35 rounded-full -mt-22">
+              <h5 class="font-bold text-xl mt-2">Bedside Night Light</h5>
+              <p class="leading-6 text-base mt-4">Soft warm light for a relaxing night mood</p>
+              <h2 class="text-xl text-green-400 mt-6">💰 Price: 110 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-6">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/LED Strip Light (5m).jpg" alt="Home Items" class="w-35 rounded-full -mt-22">
+              <h5 class="font-bold text-xl mt-4">LED Strip Light (5m)</h5>
+              <p class="leading-6 text-base mt-5">Perfect for gaming setups or behind TVs</p>
+              <h2 class="text-xl text-green-400 mt-4">💰 Price: 160 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-5">Add to Cart</a>
+            </div> 
+          </div>
+        </div>
+        <div class="container mx-auto my-20 text-center px-5">
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Classic Table Lamp.jpg" alt="Home Items" class="w-35 rounded-full -mt-21">
+              <h5 class="font-bold text-xl mt-4">Classic Table Lamp</h5>
+              <p class="leading-6 text-base mt-5">Elegant lamp that fits any room style</p>
+              <h2 class="text-xl text-green-400  mt-2">💰 Price: 260 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-6">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Wall Light Modern.jpg" alt="Home Items" class="w-35 rounded-full -mt-22">
+              <h5 class="font-bold text-xl mt-5">Wall Light Modern</h5>
+              <p class="leading-6 text-sm mt-3">Minimal wall lamp with soft ambient lighting</p>
+              <h2 class="text-xl text-green-400  mt-5">💰 Price: 190 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-5">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Rechargeable Portable Lamp.jpg" alt="Home Items" class="w-30 rounded-full -mt-28">
+              <h5 class="font-bold text-xl mt-4">Rechargeable Portable Lamp</h5>
+              <p class="leading-6 text-sm mt-3">Portable lamp for emergencies and outdoor use</p>
+              <h2 class="text-xl text-green-400  mt-2">💰 Price: 130 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div> 
+          </div>
+        </div>
+        <hr>
+      </div>
+      <hr>
+      <div id="section">
+        <div class="container mx-auto my-20 text-center px-5">
+          <h2 class="font-bold text-4xl text-violet-500">🛏️ Room Accessories</h2>
+          <br>
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Decorative Pillow.jpg" alt="Home Items" class="w-35 rounded-full -mt-22">
+              <h5 class="font-bold text-xl mt-4">Decorative Pillow</h5>
+              <p class="leading-6 text-base mt-2">Soft and stylish pillow that adds color to your room</p>
+              <h2 class="text-xl text-green-400 mt-4">💰 Price: 100 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-7">Add to Cart</a>
+            </div>
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Soft Blanket Throw.jpg" alt="Home Items" class="w-35 rounded-full -mt-22">
+              <h5 class="font-bold text-xl mt-2">Soft Blanket Throw</h5>
+              <p class="leading-6 text-base mt-4">Warm and lightweight blanket for cozy nights</p>
+              <h2 class="text-xl text-green-400 mt-6">💰 Price: 220 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-5">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Small Rug.jpg" alt="Home Items" class="w-35 rounded-full -mt-22">
+              <h5 class="font-bold text-xl mt-4">Small Rug</h5>
+              <p class="leading-6 text-base mt-3">High-quality rug perfect for bedrooms or living rooms.</p>
+              <h2 class="text-xl text-green-400 mt-2">💰 Price: 250 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-2">Add to Cart</a>
+            </div> 
+          </div>
+        </div>
+        <div class="container mx-auto my-20 text-center px-5">
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Curtain Panel.jpg" alt="Home Items" class="w-30 rounded-full -mt-25">
+              <h5 class="font-bold text-xl mt-4">Curtain Panel</h5>
+              <p class="leading-6 text-base mt-5">Elegant curtain fabric that blocks sunlight</p>
+              <h2 class="text-xl text-green-400  mt-2">💰 Price: 180 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-6">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Bedside Organizer.jpg" alt="Home Items" class="w-35 rounded-full -mt-22">
+              <h5 class="font-bold text-xl mt-5">Bedside Organizer</h5>
+              <p class="leading-6 text-sm mt-3">Keeps your phone and essentials next to your bed</p>
+              <h2 class="text-xl text-green-400  mt-5">💰 Price: 90 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-5">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Wall Mirror Round.jpg" alt="Home Items" class="w-40 rounded-full -mt-27">
+              <h5 class="font-bold text-xl mt-4">Wall Mirror Round</h5>
+              <p class="leading-6 text-sm mt-4">Stylish mirror that adds depth and light to the room</p>
+              <h2 class="text-xl text-green-400  mt-4">💰 Price: 200 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-6">Add to Cart</a>
+            </div> 
+          </div>
+        </div>
+        <hr>
+      </div>
+      <hr>
+      <div id="section">
+        <div class="container mx-auto my-20 text-center px-5">
+          <h2 class="font-bold text-4xl text-violet-500">🖥️ Home Office</h2>
+          <br>
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Desk Organizer.jpg" alt="Home Items" class="w-30 rounded-full -mt-22">
+              <h5 class="font-bold text-xl mt-4">Desk Organizer</h5>
+              <p class="leading-6 text-base mt-2">Keeps your desk neat with multiple compartments</p>
+              <h2 class="text-xl text-green-400 mt-4">💰 Price: 120 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-7">Add to Cart</a>
+            </div>
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Laptop Stand.jpg" alt="Home Items" class="w-35 rounded-full -mt-22">
+              <h5 class="font-bold text-xl mt-2">Laptop Stand</h5>
+              <p class="leading-6 text-base mt-2">Ergonomic design to improve posture while working</p>
+              <h2 class="text-xl text-green-400 mt-6">💰 Price: 170 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Pen Holder.jpg" alt="Home Items" class="w-35 rounded-full -mt-22">
+              <h5 class="font-bold text-xl mt-6">Pen Holder</h5>
+              <p class="leading-6 text-base mt-6">Simple and elegant pen holder for any desk</p>
+              <h2 class="text-xl text-green-400 mt-4">💰 Price: 60 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div> 
+          </div>
+        </div>
+        <div class="container mx-auto my-20 text-center px-5">
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Large Mouse Pad.jpg" alt="Home Items" class="w-30 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-5">Large Mouse Pad</h5>
+              <p class="leading-6 text-base mt-5">Smooth surface ideal for work and gaming</p>
+              <h2 class="text-xl text-green-400  mt-5">💰 Price: 90 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-6">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Mini Bookshelf.jpg" alt="Home Items" class="w-35 rounded-full -mt-22">
+              <h5 class="font-bold text-xl mt-5">Mini Bookshelf</h5>
+              <p class="leading-6 text-sm mt-3">Small wooden shelf for books and décor</p>
+              <h2 class="text-xl text-green-400  mt-4">💰 Price: 180 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-6">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Cable Management Box.jpg" alt="Home Items" class="w-40 rounded-full -mt-27">
+              <h5 class="font-bold text-xl mt-4">Cable Management Box</h5>
+              <p class="leading-6 text-sm mt-4">Keeps wires hidden and organized safely</p>
+              <h2 class="text-xl text-green-400  mt-4">💰 Price: 110 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-6">Add to Cart</a>
+            </div> 
+          </div>
+        </div>
+        <hr>
+      </div>
+      <hr>
+      <div id="section">
+        <div class="container mx-auto my-20 text-center px-5">
+          <h2 class="font-bold text-4xl text-violet-500">📚 Storage Items</h2>
+          <br>
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Hanging Closet Organizer.jpg" alt="Home Items" class="w-35 rounded-full -mt-22">
+              <h5 class="font-bold text-xl mt-4">Hanging Closet Organizer</h5>
+              <p class="leading-6 text-base mt-2">Great for clothes, bags, or shoes</p>
+              <h2 class="text-xl text-green-400 mt-4">💰 Price: 140 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-7">Add to Cart</a>
+            </div>
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Shoe Storage Rack.jpg" alt="Home Items" class="w-35 rounded-full -mt-22">
+              <h5 class="font-bold text-xl mt-3">Shoe Storage Rack</h5>
+              <p class="leading-6 text-base mt-3">Multi-layer rack for organizing all your shoes</p>
+              <h2 class="text-xl text-green-400 mt-5">💰 Price: 200 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-6">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Storage Baskets Set.jpg" alt="Home Items" class="w-35 rounded-full -mt-28">
+              <h5 class="font-bold text-xl mt-2">Storage Baskets Set</h5>
+              <p class="leading-6 text-base mt-2">Simple and elegant pen holder for any desk</p>
+              <h2 class="text-xl text-green-400 mt-2">💰 Price: 60 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div> 
+          </div>
+        </div>
+        <div class="container mx-auto my-20 text-center px-5">
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Drawer Storage Box.jpg" alt="Home Items" class="w-35 rounded-full -mt-27">
+              <h5 class="font-bold text-xl mt-5">Drawer Storage Box</h5>
+              <p class="leading-6 text-base mt-5">Perfect for small items and accessories</p>
+              <h2 class="text-xl text-green-400  mt-5">💰 Price: 70 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-6">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Foldable Storage Cube.jpg" alt="Home Items" class="w-40 rounded-full -mt-22">
+              <h5 class="font-bold text-xl mt-5">Foldable Storage Cube</h5>
+              <p class="leading-6 text-sm mt-5">Fabric cube that fits perfectly into shelves</p>
+              <h2 class="text-xl text-green-400  mt-6">💰 Price: 90 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-6">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Clothes Hanging Storage Bag.jpg" alt="Home Items" class="w-35 rounded-full -mt-25">
+              <h5 class="font-bold text-xl mt-6">Clothes Hanging Storage Bag</h5>
+              <p class="leading-6 text-sm mt-6">Protects clothes from dust and keeps them fresh</p>
+              <h2 class="text-xl text-green-400  mt-8">💰 Price: 80 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-6">Add to Cart</a>
+            </div> 
+          </div>
+        </div>
+        <hr>
+      </div>
+    </section>
+    <section>
+      <div id="section">
+        <div class="container mx-auto my-20 text-center px-5">
+          <h2 class="font-bold text-4xl">Our Prodect Section Electronics Categories</h2>
+          <p class="mt-8 mb-8 md:mb-20 max-w-5xl mx-auto">Browse our top categories and discover items selected to make your shopping easier and faster</p>
+          <h2 class="font-bold text-4xl text-violet-500">📱 Smartphones</h2>
+          <br>
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Galaxy X12.jpg" alt="Electronics Products" class="w-35 rounded-full -mt-22">
+              <h5 class="font-bold text-xl mt-4">Galaxy X12</h5>
+              <p class="leading-6 text-base mt-4">Affordable smartphone with a bright display and smooth performance</p>
+              <h2 class="text-xl text-green-400 mt-6">💰 Price: 4,900 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div> 
+            <br>
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Realme 14 Pro plus.jpg" alt="Electronics Products" class="w-35 rounded-full -mt-25">
+              <h5 class="font-bold text-xl mt-4">Realme 14 Pro plus</h5>
+              <p class="leading-6 text-base mt-4">Fast 5G connection and long battery life for daily use</p>
+              <h2 class="text-xl text-green-400 mt-7">💰 Price: 7,200 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-6">Add to Cart</a>
+            </div> 
+            <br>
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+                <br>
+              <img src="imgs/iPhone 14.jpg" alt="Electronics Products" class="w-35 rounded-full -mt-30">
+              <h5 class="font-bold text-xl mt-2">iPhone 14</h5>
+              <p class="leading-6 text-base mt-2">A premium smartphone with a powerful chip, excellent camera system, and smooth iOS experience</p>
+              <h2 class="text-xl text-green-400 mt-2">💰 Price: 32,000 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-2">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+        <div class="container mx-auto my-20 text-center px-5">
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Xiaomi Redmi Note 12,.jpg" alt="Electronics Products" class="w-35 rounded-full -mt-22">
+              <h5 class="font-bold text-xl mt-4">Xiaomi Redmi Note 12</h5>
+              <p class="leading-6 text-base mt-2">Affordable mid-range phone with large screen and long battery life</p>
+              <h2 class="text-xl text-green-400  mt-2">💰 Price: 6,800 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-6">Add to Cart</a>
+            </div>
+            <br> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Samsung Galaxy A54.jpg" alt="Electronics Products" class="w-35 rounded-full -mt-22">
+              <h5 class="font-bold text-xl mt-4">Samsung Galaxy A54</h5>
+              <p class="leading-6 text-sm mt-4">Balanced mid-range device offering reliable performance and solid camera quality</p>
+              <h2 class="text-xl text-green-400  mt-2">💰 Price: 11,500 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-3">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Oppo Reno 10.jpg" alt="Electronics Products" class="w-35 rounded-full -mt-25">
+              <h5 class="font-bold text-xl mt-4">Oppo Reno 10</h5>
+              <p class="leading-6 text-sm mt-4">Stylish design and good camera features aimed at photography enthusiasts</p>
+              <h2 class="text-xl text-green-400  mt-4">💰 Price: 13,000 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div> 
+          </div>
+          <br>  
+        </div>
+        <hr>
+      </div>
+      <hr>
+      <div id="section">
+        <div class="container mx-auto my-20 text-center px-5">
+          <h2 class="font-bold text-4xl text-violet-500">💻 Laptops & Computers</h2>
+          <br>
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/MacBook Air M1.jpg" alt="Electronics Products" class="w-35 rounded-full -mt-21">
+              <h5 class="font-bold text-xl mt-4">MacBook Air M1</h5>
+              <p class="leading-6 text-base mt-2">Ultra-light laptop with excellent battery life and smooth Apple M1 performance</p>
+              <h2 class="text-xl text-green-400 mt-1">💰 Price: 42,000 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-2">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Dell XPS 13.jpg" alt="Electronics Products" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-1">Dell XPS 13</h5>
+              <p class="leading-6 text-base mt-2">Premium compact laptop with near-borderless display and strong build quality</p>
+              <h2 class="text-xl text-green-400">💰 Price: 38,000 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/HP Pavilion 15.jpg" alt="Electronics Products" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-3">HP Pavilion 15</h5>
+              <p class="leading-6 text-base mt-2">Reliable all-rounder laptop suitable for work, browsing and daily tasks</p>
+              <h2 class="text-xl text-green-400">💰 Price: 22,000 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-2">Add to Cart</a>
+            </div> 
+          </div>
+        </div>
+        <div class="container mx-auto my-20 text-center px-5">
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Lenovo IdeaPad 3.jpg" alt="Electronics Products" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-2">Lenovo IdeaPad 3</h5>
+              <p class="leading-6 text-base mt-2">Budget-friendly laptop with adequate performance for students and basics</p>
+              <h2 class="text-xl text-green-400  mt-2">💰 Price: 17,500 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-2">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/ASUS TUF Gaming F15.jpg" alt="Electronics Products" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-2">ASUS TUF Gaming F15</h5>
+              <p class="leading-6 text-sm mt-2">Durable gaming laptop with dedicated GPU and cooling for gaming sessions</p>
+              <h2 class="text-xl text-green-400  mt-2">💰 Price: 48,000 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-2">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Acer Aspire 7.jpg" alt="Electronics Products" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-2">Acer Aspire 7</h5>
+              <p class="leading-6 text-sm mt-2">Powerful mid-range laptop good for work, light gaming and multitasking</p>
+              <h2 class="text-xl text-green-400  mt-2">💰 Price: 28,000 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-2">Add to Cart</a>
+            </div> 
+          </div>
+        </div>
+        <hr>
+      </div>
+      <hr>
+      <div id="section">
+        <div class="container mx-auto my-20 text-center px-5">
+          <h2 class="font-bold text-4xl text-violet-500">🎧 Audio & Headphones</h2>
+          <br>
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Apple AirPods Pro 2.jpg" alt="Electronics Products" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-2">Apple AirPods Pro 2</h5>
+              <p class="leading-6 text-base mt-2">True wireless earbuds with active noise cancellation and seamless Apple integration</p>
+              <h2 class="text-xl text-green-400 mt-2">💰 Price: 6,500 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-2">Add to Cart</a>
+            </div>
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Sony WH-1000XM4.jpg" alt="Electronics Products" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-2">Sony WH-1000XM4</h5>
+              <p class="leading-6 text-base mt-2">Top-tier over-ear headphones with industry-leading noise cancellation and sound quality</p>
+              <h2 class="text-xl text-green-400 mt-2">💰 Price: 9,000 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-2">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/JBL Tune 510BT.jpg" alt="Electronics Products" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-2">JBL Tune 510BT</h5>
+              <p class="leading-6 text-base mt-2">Affordable wireless on-ear headphones with solid battery life and bass-forward sound</p>
+              <h2 class="text-xl text-green-400">💰 Price: 1,500 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div> 
+          </div>
+        </div>
+        <div class="container mx-auto my-20 text-center px-5">
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Samsung Galaxy Buds 2.jpg" alt="Electronics Products" class="w-35 rounded-full -mt-21">
+              <h5 class="font-bold text-xl mt-2">Samsung Galaxy Buds 2</h5>
+              <p class="leading-6 text-base mt-2">Compact earbuds with balanced sound and good comfort for daily use</p>
+              <h2 class="text-xl text-green-400  mt-2">💰 Price: 2,800 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-2">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Sony WF-C500d.jpg" alt="Electronics Products" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-2">Sony WF-C500d</h5>
+              <p class="leading-6 text-sm mt-2">Compact true wireless earbuds offering clear sound and reliable fit</p>
+              <h2 class="text-xl text-green-400  mt-2">💰 Price: 1,200 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-2">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Razer Kraken X.jpg" alt="Electronics Products" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-2">Razer Kraken X</h5>
+              <p class="leading-6 text-sm mt-2">Lightweight gaming headset with comfortable fit and clear in-game audio</p>
+              <h2 class="text-xl text-green-400  mt-2">💰 Price: 1,800 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-2">Add to Cart</a>
+            </div> 
+          </div>
+        </div>
+        <hr>
+      </div>
+      <hr>
+      <div id="section">
+        <div class="container mx-auto my-20 text-center px-5">
+          <h2 class="font-bold text-4xl text-violet-500">🏠 Smart Home Devices</h2>
+          <br>
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Google Nest Mini.jpg" alt="Smart Home Devices" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-2">Google Nest Mini</h5>
+              <p class="leading-6 text-base mt-4">Compact smart speaker for voice commands, music and smart-home control</p>
+              <h2 class="text-xl text-green-400 mt-4">💰 Price: 2,400 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div>
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Amazon Echo Dot (5th Gen).jpg" alt="Smart Home Devices" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-4">Amazon Echo Dot (5th Gen)</h5>
+              <p class="leading-6 text-base mt-2">Small Alexa-enabled speaker for voice assistance and smart routines</p>
+              <h2 class="text-xl text-green-400 mt-4">💰 Price: 2,200 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Xiaomi Mi Smart LED Bulb.jpg" alt="Smart Home Devices" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-4">Xiaomi Mi Smart LED Bulb</h5>
+              <p class="leading-6 text-base mt-4">Color-changing smart bulb controllable via app or voice assistant</p>
+              <h2 class="text-xl text-green-400 mt-2">💰 Price: 450 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div> 
+          </div>
+        </div>
+        <div class="container mx-auto my-20 text-center px-5">
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/TP-Link Tapo C200 Camera.jpg" alt="Smart Home Devices" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-4">TP-Link Tapo C200 Camera</h5>
+              <p class="leading-6 text-base mt-2">Home security camera with pan/tilt and remote live streaming</p>
+              <h2 class="text-xl text-green-400  mt-2">💰 Price: 1,600 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Xiaomi Mi Smart Plug.jpg" alt="Smart Home Devices" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-4">Xiaomi Mi Smart Plug</h5>
+              <p class="leading-6 text-sm mt-2">Small Wi-Fi smart plug to turn devices on/off remotely</p>
+              <h2 class="text-xl text-green-400  mt-6">💰 Price: 350 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/iRobot Roomba 692.jpg" alt="Smart Home Devices" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-2">iRobot Roomba 692</h5>
+              <p class="leading-6 text-sm mt-2">Entry-level robot vacuum for automated floor cleaning and scheduling</p>
+              <h2 class="text-xl text-green-400  mt-2">💰 Price: 14,000 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div> 
+          </div>
+        </div>
+        <hr>
+      </div>
+      <hr>
+      <div id="section">
+        <div class="container mx-auto my-20 text-center px-5">
+          <h2 class="font-bold text-4xl text-violet-500">🔌 Accessories & Cables</h2>
+          <br>
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Anker PowerCore 20000 mAh.jpg" alt="Accessories & Cables" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-2">Anker PowerCore 20000 mAh</h5>
+              <p class="leading-6 text-base mt-4">High-capacity power bank for multiple full charges on smartphones</p>
+              <h2 class="text-xl text-green-400 mt-4">💰 Price: 1,300 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div>
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Apple 20W USB-C Charger.jpg" alt="Accessories & Cables" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-2">Apple 20W USB-C Charger</h5>
+              <p class="leading-6 text-base mt-2">Compact fast charger compatible with modern iPhones and iPads</p>
+              <h2 class="text-xl text-green-400 mt-2">💰 Price: 650 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-2">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Anker USB-C to USB-C Cable.jpg" alt="Accessories & Cables" class="w-35 rounded-full -mt-22">
+              <h5 class="font-bold text-xl mt-4">Anker USB-C to USB-C Cable</h5>
+              <p class="leading-6 text-base mt-2">Durable fast-charging cable for USB-C devices</p>
+              <h2 class="text-xl text-green-400 mt-4">💰 Price: 220 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-6">Add to Cart</a>
+            </div> 
+          </div>
+        </div>
+        <div class="container mx-auto my-20 text-center px-5">
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Baseus Wireless Charger Pad.jpg" alt="Accessories & Cables" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-4">Baseus Wireless Charger Pad</h5>
+              <p class="leading-6 text-base mt-4">Qi-compatible pad offering convenient cable-free charging</p>
+              <h2 class="text-xl text-green-400  mt-2">💰 Price: 800 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-2">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Logitech M185 Mouse.jpg" alt="Accessories & Cables" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-2">Logitech M185 Mouse</h5>
+              <p class="leading-6 text-sm mt-2">Simple reliable wireless mouse with plug-and-play connectivity</p>
+              <h2 class="text-xl text-green-400  mt-4">💰 Price: 450 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Ugreen Laptop Stand.jpg" alt="Accessories & Cables" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-4">Ugreen Laptop Stand</h5>
+              <p class="leading-6 text-sm mt-4">Adjustable stand that improves laptop ergonomics and cooling</p>
+              <h2 class="text-xl text-green-400  mt-2">💰 Price: 1,100 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-2">Add to Cart</a>
+            </div> 
+          </div>
+        </div>
+        <hr>
+      </div>
+      <hr>
+      <div id="section">
+        <div class="container mx-auto my-20 text-center px-5">
+          <h2 class="font-bold text-4xl text-violet-500">🖥️ Computer Components</h2>
+          <br>
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Samsung 970 EVO Plus SSD 500GB.jpg" alt="🖥️ Computer Components" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-2">Samsung 970 EVO Plus SSD 500GB</h5>
+              <p class="leading-6 text-base mt-2">High-performance NVMe SSD for fast system boot and load times</p>
+              <h2 class="text-xl text-green-400 mt-2">💰 Price: 2,800 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div>
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Corsair Vengeance 16GB DDR4 RAM.jpg" alt="🖥️ Computer Components" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-2">Corsair Vengeance 16GB DDR4 RAM</h5>
+              <p class="leading-6 text-base mt-2">Reliable memory kit to boost multitasking and gaming performance</p>
+              <h2 class="text-xl text-green-400 mt-2">💰 Price: 1,200 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/NVIDIA GTX 1650 GPU.jpg" alt="🖥️ Computer Components" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-4">NVIDIA GTX 1650 GPU</h5>
+              <p class="leading-6 text-base mt-2">Entry-level discrete GPU suitable for light gaming and multimedia</p>
+              <h2 class="text-xl text-green-400 mt-2">💰 Price: 6,500 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-2">Add to Cart</a>
+            </div> 
+          </div>
+        </div>
+        <div class="container mx-auto my-20 text-center px-5">
+          <div class="mt-10 flex flex-col space-x-0 space-y-5 md:flex-row md:space-x-5 md:space-y-0">
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Cooler Master Hyper 212 CPU Cooler.jpg" alt="🖥️ Computer Components" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-2">Cooler Master Hyper 212 CPU Cooler</h5>
+              <p class="leading-6 text-base mt-2">Popular air cooler offering good thermal performance for CPUs</p>
+              <h2 class="text-xl text-green-400  mt-2">💰 Price: 900 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/Corsair CV550 Power Supply.jpg" alt="🖥️ Computer Components" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-4">Corsair CV550 Power Supply</h5>
+              <p class="leading-6 text-sm mt-4">Basic reliable PSU for small to mid-range builds</p>
+              <h2 class="text-xl text-green-400  mt-4">💰 Price: 1,400 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4">Add to Cart</a>
+            </div> 
+            <div class="bg-slate-900 md:w-1/3 mx-10 my-10 items-center flex flex-col p-6 space-y-2 rounded-xl border border-slate-500">
+              <img src="imgs/NZXT H510 Case.jpg" alt="🖥️ Computer Components" class="w-35 rounded-full -mt-20">
+              <h5 class="font-bold text-xl mt-4">NZXT H510 Case</h5>
+              <p class="leading-6 text-sm mt-4">Sleek mid-tower case with good cable management and tempered glass side panel</p>
+              <h2 class="text-xl text-green-400  mt-4">💰 Price: 1,600 EGP</h2>
+              <a href="#" class="py-2 px-6 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-6">Add to Cart</a>
+            </div> 
+          </div>
+          <br>
+          <br>
+          <br>
+            <a href="index.html" class="py-5 px-16 bg-white text-violet-500 rounded-full hover:bg-violet-700 hover:text-white self-center mt-4"><i class="fa-solid fa-house mr-2 text-xl"></i>Home Page</a>
+        </div>
+        <hr>
+      </div>
+    </section>
+    <footer class="container bg-violet-500 mx-auto p-6 font-sans text-lg font-semibold w-full">
+      <div class="justify-center text-center">
+        <h2>GREATED BY STAR CODING</h2>
+        <br>
+        <i class="fa-brands fa-facebook-f cursor-pointer my-2 mx-4 hover:text-sky-500 text-3xl"></i>
+        <i class="fa-brands fa-linkedin cursor-pointer my-2 mx-4 hover:text-gray-800 text-3xl"></i>
+        <i class="fa-brands fa-whatsapp cursor-pointer my-2 mx-4 hover:text-green-500 text-3xl"></i>
+        <i class="fa-brands fa-instagram cursor-pointer my-2 mx-4 hover:text-red-500 text-3xl"></i>
+      </div>
+    </footer>
+    <script src="JS/script.js"></script>
+</body>
+</html>
